@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 KaosCord Discord server
+    url: https://discord.gg/kaoscord
+    about: For plugin requests, support questions, and general help - join the KaosCord server
+  - name: 🔌 Plugin Requests
+    url: https://discord.gg/kaoscord
+    about: Want a new plugin? Request it on the KaosCord server, not here
+  - name: ⬇️ Download the latest KaosCord
+    url: https://kaoscord.com/download
+    about: Discord grey or not starting? Get the newest installer first and click Update
+  - name: 🖥️ KaosCord Desktop app problems
+    url: https://github.com/KaosCord/KaosCordDesktop/issues
+    about: The window, tray, taskbar, screen sharing, setup or updates of KaosCord Desktop. Plugin bugs stay here

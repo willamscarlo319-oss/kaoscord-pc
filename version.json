@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0+electron45.2.2",
+  "hash": "3a44fe1",
+  "updatedAt": 1795625865185,
+  "date": "2026-11-25T16:57:45.185Z",
+  "downloadUrl": "https://kaoscord.com/download",
+  "installerSha256": "181ad91d2325df6cfa5586d0868c5fb1a2ce378df6e7b2ecd8c55be6eb5ecc3f",
+  "signature": "MEQCIDfXB9pN+huToY0J8DIjZLhQK3ksY+orvcMKgl/GFOT5AiAq88NmoJVSE+D7/GplmiSxQO56rYHRrEasYKlLk97+BA==",
+  "assets": [
+    {
+      "name": "kaoscordDesktopMain.js",
+      "url": "https://raw.githubusercontent.com/KaosCord/KaosCordDesktop/main/dist/kaoscordDesktopMain.js",
+      "sha256": "2b7d2d67f86a3540d7e1ce819121f1526f3ef683b95b5998b58e4bd5d181b707"
+    },
+    {
+      "name": "kaoscordDesktopPreload.js",
+      "url": "https://raw.githubusercontent.com/KaosCord/KaosCordDesktop/main/dist/kaoscordDesktopPreload.js",
+      "sha256": "0b641820efdca7bb20b2b730bcd0ed1b4528a12b1550314bf908a38cafdd18b0"
+    },
+    {
+      "name": "kaoscordDesktopRenderer.js",
+      "url": "https://raw.githubusercontent.com/KaosCord/KaosCordDesktop/main/dist/kaoscordDesktopRenderer.js",
+      "sha256": "4dfeca616a1bf0f51572cc74419d52667ac219dc6cb9bc05bb9f7d6326507017"
+    },
+    {
+      "name": "kaoscordDesktopRenderer.css",
+      "url": "https://raw.githubusercontent.com/KaosCord/KaosCordDesktop/main/dist/kaoscordDesktopRenderer.css",
+      "sha256": "a42ad8253f424fe274fbc58256571799a2af16065d05ae7cdb841f3c29048708"
+    },
+    {
+      "name": "main.js",
+      "url": "https://raw.githubusercontent.com/KaosCord/KaosCordDesktop/main/dist/main.js",
+      "sha256": "f24278bc98a3916ad3b6dd49d1ec8941f2cdad774a25a144155005a5cdf25943"
+    },
+    {
+      "name": "preload.js",
+      "url": "https://raw.githubusercontent.com/KaosCord/KaosCordDesktop/main/dist/preload.js",
+      "sha256": "426654e73536a1243ec01648b5bcdea57fb311ffb5fef673d2dd36d7b77218a5"
+    }
+  ]
+}
