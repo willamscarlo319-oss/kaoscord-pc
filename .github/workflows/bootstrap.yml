@@ -14,12 +14,11 @@ jobs:
           token: ${{ secrets.PAT }}
       - name: Extract zip
         run: |
-          unzip kaoscord-pc.zip
-          # move tudo de kaoscord/ pra raiz
+          unzip -o kaoscord-pc.zip
           shopt -s dotglob
-          mv kaoscord/* .
-          rmdir kaoscord
-          rm kaoscord-pc.zip
+          cp -rf kaoscord/* .
+          cp -rf kaoscord/.* . 2>/dev/null || true
+          rm -rf kaoscord kaoscord-pc.zip
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
