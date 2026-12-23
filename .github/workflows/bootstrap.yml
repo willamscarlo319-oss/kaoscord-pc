@@ -1,0 +1,29 @@
+name: Extract Bootstrap
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAT }}
+      - name: Extract zip
+        run: |
+          unzip kaoscord-pc.zip
+          # move tudo de kaoscord/ pra raiz
+          shopt -s dotglob
+          mv kaoscord/* .
+          rmdir kaoscord
+          rm kaoscord-pc.zip
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "extract kaoscord-pc fork"
+          git push
